@@ -1,0 +1,5 @@
+﻿  Main.cpp
+  Static.cpp
+  Generating Code...
+Main.obj : error LNK2001: unresolved external symbol "int s_Variable" (?s_Variable@@3HA)
+E:\Develop\C++\Static\x64\Debug\Static.exe : fatal error LNK1120: 1 unresolved externals

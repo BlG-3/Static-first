@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Develop\\C\u002B\u002B\\Static\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A53114AE-FB94-4B28-A40A-E52727D6B689}|Static.vcxproj|E:\\Develop\\C\u002B\u002B\\Static\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A53114AE-FB94-4B28-A40A-E52727D6B689}|Static.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A53114AE-FB94-4B28-A40A-E52727D6B689}|Static.vcxproj|E:\\Develop\\C\u002B\u002B\\Static\\Static.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A53114AE-FB94-4B28-A40A-E52727D6B689}|Static.vcxproj|solutionrelative:Static.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 147,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Static.cpp",
+              "DocumentMoniker": "E:\\Develop\\C\u002B\u002B\\Static\\Static.cpp",
+              "RelativeDocumentMoniker": "Static.cpp",
+              "ToolTip": "E:\\Develop\\C\u002B\u002B\\Static\\Static.cpp*",
+              "RelativeToolTip": "Static.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-15T09:11:57.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "E:\\Develop\\C\u002B\u002B\\Static\\Main.cpp",
+              "RelativeDocumentMoniker": "Main.cpp",
+              "ToolTip": "E:\\Develop\\C\u002B\u002B\\Static\\Main.cpp*",
+              "RelativeToolTip": "Main.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-15T09:11:49.68Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
